@@ -7,58 +7,55 @@
 -->
 
 <div align="center">
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,45:164E8C,75:2563EB,100:38BDF8&height=220&section=header&text=Bruno%20J.%20Adriano&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descSize=18&descAlignY=58"
-  alt="Bruno J. Adriano"
-/>
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,45:164E8C,75:2563EB,100:38BDF8&height=220&section=header&text=Bruno%20J.%20Adriano&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Integration&descSize=18&descAlignY=58"
+    alt="Bruno J. Adriano — Software Engineer | Full Stack Developer | AI Integration"
+  />
 
 **Desenvolvendo soluções simples para problemas complexos.**
 
-`TypeScript` · `JavaScript` · `Java`
+`TypeScript` · `JavaScript` · `Python`
 
 </div>
 
 ## Sobre mim
 
-Sou desenvolvedor Full Stack com experiência profissional no desenvolvimento de aplicações web, atuando no frontend, backend, bancos de dados e infraestrutura.
+Me chamo Bruno e cresci na frente de computadores. A curiosidade de entender como eles funcionavam me levou à engenharia de software. Hoje curso Sistemas para Internet na UNIVALI, desenvolvo sistemas web e integrações e exploro o empreendedorismo criando meus próprios produtos. Também me interesso por infraestrutura em nuvem e por integrar IA a aplicações.
 
-Trabalho principalmente com JavaScript, TypeScript, React e Node.js, desenvolvendo APIs REST e aplicando boas práticas de desenvolvimento, organização de código e manutenção de sistemas. Também possuo experiência com otimização de consultas SQL, automação de processos e serviços AWS.
+Gosto de fazer as coisas funcionarem e de entender por que funcionam. Tenho apreço pela velha guarda da computação, gosto de ler sobre o que já foi construído e acompanho as novidades pensando em quais fazem sentido para os problemas que quero resolver.
 
-Atualmente curso Sistemas para Internet na UNIVALI e busco aprofundar meus conhecimentos em Arquitetura de Software, Design de APIs, escalabilidade e desenvolvimento de aplicações eficientes e sustentáveis.
-
-## Projetos
-
-### [Munus](https://github.com/AdrianousDev/Munus)
-
-Aplicação web para gerenciamento de tarefas, desenvolvida com foco em organização, produtividade e arquitetura Full Stack.
-
-`React` `TypeScript` `Astro` `PostgREST` `PostgreSQL`
+Também gosto de pensar no lado de negócio dos produtos que crio, desde entender quem usaria uma ideia até descobrir se ela resolve um problema real. Essa mistura de curiosidade técnica e vontade de construir algo útil é o que me faz querer continuar aprendendo.
 
 ## Tecnologias
 
 **Linguagens e Runtime**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-164E8C?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-164E8C?style=flat-square&logo=javascript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-164E8C?style=flat-square&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-164E8C?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**Frontend e Backend**
+**Frontend**
 
 ![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-2563EB?style=flat-square&logo=vuedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-2563EB?style=flat-square&logo=react&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2563EB?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend**
+
 ![Express.js](https://img.shields.io/badge/Express.js-2563EB?style=flat-square&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-2563EB?style=flat-square&logo=springboot&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-2563EB?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-2563EB?style=flat-square&logo=fastapi&logoColor=white)
 
 **Bancos de Dados**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-164E8C?style=flat-square&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-164E8C?style=flat-square&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-164E8C?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-164E8C?style=flat-square&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-2563EB?style=flat-square&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-2563EB?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-2563EB?style=flat-square&logo=redis&logoColor=white)
 
 **Infraestrutura e Ferramentas**
 
