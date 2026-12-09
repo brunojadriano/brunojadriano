@@ -64,6 +64,8 @@ Também gosto de pensar no lado de negócio dos produtos que crio, desde entende
 ![NGINX](https://img.shields.io/badge/NGINX-2563EB?style=flat-square&logo=nginx&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-2563EB?style=flat-square&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-2563EB?style=flat-square&logo=git&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-2563EB?style=flat-square&logo=openai&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-2563EB?style=flat-square&logo=openai&logoColor=white)
 
 ## Contribuições
 
