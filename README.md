@@ -39,7 +39,6 @@ Também gosto de pensar no lado de negócio dos produtos que crio, desde entende
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-2563EB?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-2563EB?style=flat-square&logo=react&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2563EB?style=flat-square&logo=tailwindcss&logoColor=white)
