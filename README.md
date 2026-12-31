@@ -13,7 +13,7 @@
     alt="Bruno J. Adriano — Software Engineer | Full Stack Developer | AI Integration"
   />
 
-**Desenvolvendo soluções simples para problemas complexos.**
+**Desenvolvendo soluções simples para problemas complexos. Quebrando problemas complexos em problemas menores.**
 
 `TypeScript` · `JavaScript` · `Python`
 
